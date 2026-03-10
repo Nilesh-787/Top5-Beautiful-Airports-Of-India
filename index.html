@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beautiful Airports of India</title>
+<style>
+nav a{
+margin:0 20px;
+text-decoration:none;
+color:#FFD700;
+font-weight:boldd;
+}
+nav a:hover{
+color:white;
+}
+</style>
+
+<style>
+img {
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+</style>
+
+
+<style>
+body{
+margin:0;
+
+}
+
+.hero{
+height:100vh;
+background:url("csmiatype.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+#typing{
+color:white;
+font-size:45px;
+font-weight:bold;
+border-right:4px solid white;
+padding-right:10px;
+}
+
+</style>
+
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+
+}
+
+/* cards container */
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:nowrap;
+padding:40px;
+}
+
+/* card design */
+.card{
+width:260px;
+
+border-radius:12px;
+overflow:hidden;
+border:1px solid #ddd;
+transition:0.3s;
+}
+
+/* hover effect */
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* image */
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+/* text */
+.card h3{
+margin:15px;
+}
+
+.card p{
+margin:0 15px 15px;
+font-size:14px;
+
+}
+
+/* button */
+.card a{
+display:block;
+margin:15px;
+padding:8px;
+
+text-decoration:none;
+border-radius:6px;
+}
+
+</style>
+
+
+</head>
+
+<body bgcolor="#0A2F5C" text="#D2CB8E">
+
+<center>
+<marquee>
+<h1><u><b>Some of the most Beautiful Airports of India</b></u></h1>
+</marquee>
+<br><hr><br>
+
+
+<section class="hero">
+<h1 id="typing"></h1>
+</section>
+
+<script>
+
+const texts = [
+"Some of the Most Beautiful Airports of India ✈️",
+"Explore India's Stunning Airports 🌍",
+"Discover Modern Aviation Architecture 🛫",
+"Experience World Class Airport Design ✨",
+];
+
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+function type(){
+
+if(count === texts.length){
+count = 0;
+}
+
+currentText = texts[count];
+letter = currentText.slice(0, ++index);
+
+document.getElementById("typing").textContent = letter;
+
+if(letter.length === currentText.length){
+setTimeout(erase,1500);
+}else{
+setTimeout(type,70);
+}
+
+}
+
+function erase(){
+
+letter = currentText.slice(0, --index);
+
+document.getElementById("typing").textContent = letter;
+
+if(letter.length === 0){
+count++;
+setTimeout(type,500);
+}else{
+setTimeout(erase,40);
+}
+
+}
+
+type();
+
+</script>
+<br>
+
+
+<hr>
+</center>
+<br>
+<center>
+
+<h2>
+<nav>
+<a href="home.html">Home</a>|
+<a href="aboutus.html">About us</a>|
+<a href="featuredairports.html">Featured Airports</a>|
+<a href="gallery.html">Gallery</a>|
+<a href="contactus.html">Contact Us</a>|
+<a href="current data.html">Live Info</a>
+
+</nav>
+</h2>
+<br>
+<hr>
+</center>
+
+
+<br><br><br>
+
+<p><center><h3>India is home to some of the most beautiful and technologically advanced airports in the world. <br>
+Over the past decade, Indian aviation infrastructure has grown rapidly, transforming airports into modern architectural landmarks. <br>
+These airports are not only gateways to cities but also 
+symbols of innovation, culture, and world-class hospitality.</h3></center></p>
+<br><br><br>
+<center>
+<span style="color:gold;">
+<h1>Architecture and Design Excellence</h1>
+</span>
+<p><h3>Many airports in India are known for their breathtaking architecture. Large glass facades,<br> 
+unique ceiling patterns, spacious terminals, and artistic interiors make them stand out globally.<br> 
+Several airports incorporate traditional Indian cultural elements into modern designs, creating 
+a perfect blend of heritage and technology.
+</h3>
+</p>
+</center>
+<br><br><br>
+<center>
+<span style="color:gold;">
+<h1>World-Class Facilities</h1>
+</span>
+<h3>
+<p>
+Indian airports now offer premium lounges, high-end shopping outlets, fine dining restaurants, <br>
+advanced security systems, digital check-in kiosks, and smooth baggage handling services. <br>
+Passengers can enjoy a seamless and comfortable journey whether they are traveling <br>
+domestically or internationally.
+</p>
+</h3>
+</center>
+<br><br><br>
+<center>
+<span style="color:gold;">
+<h1>Sustainability and Green Initiatives</h1>
+</span>
+<h3>
+<p>
+Some of India's airports are globally recognized for their eco-friendly infrastructure. <br>
+Solar power plants, rainwater harvesting systems, and green building certifications <br>
+have made them leaders in sustainable aviation. These initiatives not only reduce <br>
+environmental impact but also promote responsible development.
+</p>
+</h3>
+</center>
+
+<br><br><br><br><br><br><br>
+<hr>
+<br>
+<h1>
+<span style="color:gold;">
+
+
+
+<h2 style="text-align:center;">Famous Airports</h2>
+
+
+
+
+<h2 style="text-align:center;">Beautiful Airports of India</h2>
+</span>
+<br><hr>
+
+<div class="cards">
+
+<div class="card">
+<img src="kemp1.jpg">
+<h3><span style="color:gold;">Kempegowda International Airport</span></h3>
+<p>Known for its beautiful garden themed terminal.</p>
+
+</div>
+
+
+<div class="card">
+<img src="csmia1.jpg">
+<h3><span style="color:gold;">Chhatrapati Shivaji Maharaj International Airport</span></h3>
+<p>Famous for its iconic terminal architecture.</p>
+
+</div>
+
+<div class="card">
+<img src="igi1.jpg">
+<h3><span style="color:gold;">Indira Gandhi International Airport</span></h3>
+<p>India's largest and busiest aviation hub.</p>
+
+</div>
+
+
+<div class="card">
+<img src="rgi1.jpg">
+<h3><span style="color:gold;">Rajiv Gandhi International Airport</span></h3>
+<p>Modern airport in Hyderabad known for its efficient design and connectivity.</p>
+
+</div>
+
+<div class="card">
+<img src="mi1.jpg">
+<h3><span style="color:gold;">Manohar International Airport</span></h3>
+<p>Goa’s newest airport supporting tourism and international travel.</p>
+
+</div>
+
+
+
+</div>
+
+<br><br><br><br>
+<hr>
+
+<center>
+<h2>Overview of Featured Airports</h2>
+</center>
+<hr>
+
+
+
+<span style="color:gold;">
+
+
+1.Kempegowda International Airport, Bengaluru &#9992
+</span>
+</h1>
+<br>
+<center>
+<img src="kemp1.jpg" style="border:7px solid #ffd369;" alt="Airport"/height=400>
+</center>
+<br>
+<center>
+<h3>
+Kempegowda International Airport is one of India’s most modern aviation hubs, serving the dynamic city of Bengaluru. Renowned for its eco-friendly Terminal 2 and lush garden-inspired design, the airport blends sustainability with world-class infrastructure. With seamless passenger services, advanced technology, and expanding global connectivity, it continues to set new standards in Indian aviation.
+</h3>
+</center>
+
+<center>
+<h1>
+<a href="airport1.html" target="_blank" style="color:gold;text-decoration:none;"><u>Click here for detailed overview</u></a>
+</center>
+</h1>
+<br>
+<br>
+<hr>
+<br>
+
+
+<h1>
+<span style="color:gold;">
+2.Chhatrapati Shivaji Maharaj International Airport, Mumbai &#9992
+</span>
+</h1>
+<br>
+<center>
+<img src="csmia1.jpg" style="border:7px solid #ffd369;" alt="Airport"/height=250>
+</center>
+<br>
+<center>
+<h3>
+Chhatrapati Shivaji Maharaj International Airport is one of India’s busiest and most iconic aviation hubs, serving the financial capital Mumbai. Known for its award-winning Terminal 2 and striking architectural design inspired by Indian heritage, the airport handles a massive volume of domestic and international passengers every year. It plays a vital role in connecting India to major global destinations while offering a world-class travel experience.
+</h3>
+</center>
+
+<center>
+<h1>
+<a href="airport2.html" target="_blank" style="color:gold;text-decoration:none;"><u>Click here for detailed overview</u></a>
+</center>
+</h1>
+
+<br>
+<br>
+<hr>
+<br>
+
+
+<h1>
+<span style="color:gold;">
+3.Indira Gandhi International Airport, Delhi &#9992
+</span>
+</h1>
+<br>
+<center>
+<img src="igi1.jpg" style="border:7px solid #ffd369;" alt="Airport"/height=360>
+</center>
+<br>
+<center>
+<h3>
+Indira Gandhi International Airport is the primary international gateway serving New Delhi, India’s capital city. As one of the busiest airports in the country, it connects India to major destinations across the globe. Known for its world-class Terminal 3, modern infrastructure, and high passenger capacity, the airport plays a vital role in international diplomacy, business travel, and tourism.
+</h3>
+</center>
+
+<center>
+<h1>
+<a href="airport3.html" target="_blank" style="color:gold;text-decoration:none;"><u>Click here for detailed overview</u></a>
+</center>
+</h1>
+
+<br>
+<br>
+<hr>
+<br>
+
+
+<h1>
+<span style="color:gold;">
+4.Rajiv Gandhi International Airport, Hyderabad &#9992
+</span>
+</h1>
+<br>
+<center>
+<img src="rgi1.jpg" style="border:7px solid #ffd369;" alt="Airport"/height=240>
+</center>
+<br>
+<center>
+<h3>
+Rajiv Gandhi International Airport is the primary international gateway serving Hyderabad, Telangana. Known for its modern infrastructure and efficient operations, the airport is one of the busiest aviation hubs in South India. It offers excellent connectivity to major domestic and international destinations while providing passengers with world-class facilities and a comfortable travel experience.
+</h3>
+</center>
+
+<center>
+<h1>
+<a href="airport4.html" target="_blank" style="color:gold;text-decoration:none;"><u>Click here for detailed overview</u></a>
+</center>
+</h1>
+
+<br>
+<br>
+<hr>
+<br>
+
+
+
+
+
+
+<h1>
+<span style="color:gold;">
+5.Manohar International Airport, Goa &#9992
+</span>
+</h1>
+<br>
+<center>
+<img src="mi1.jpg" style="border:7px solid #ffd369;" alt="Airport"/height=200>
+</center>
+<br>
+<center>
+<h3>
+Manohar International Airport is one of India’s newest and most modern airports, serving the state of Goa. Located in Mopa, North Goa, the airport was developed to support the growing number of domestic and international tourists visiting the region. Known for its contemporary architecture, spacious terminal design, and modern passenger facilities, the airport plays an important role in strengthening Goa’s connectivity with major cities in India and abroad while providing travelers with a smooth and comfortable airport experience.
+</h3>
+</center>
+
+<center>
+<h1>
+<a href="airport5.html" target="_blank" style="color:gold;text-decoration:none;"><u>Click here for detailed overview</u></a>
+</center>
+</h1>
+
+<br>
+<br>
+<hr>
+<br>
+
+
+<center>
+<a href="https://www.dgca.gov.in/" target="_blank" style="color:#ffd369; text-decoration:none;">
+<img src="dgca1.jpg" alt="DGCA">
+<h4>DGCA</h4>
+</a>
+<br><hr><br><br>
+<a href="https://www.aai.aero/" target="_blank" style="color:#ffd369; text-decoration:none;">
+<img src="aai1.jpg" alt="AAI"/height=155>
+<h4>Airports Authority of India</h4>
+</a>
+<br><hr><br><br>
+<a href="https://www.civilaviation.gov.in/" target="_blank" style="color:#ffd369; text-decoration:none;">
+<img src="moca1.jpg" alt="MOCA"/height=160>
+<h4>Ministry of Civil Aviation, India</h4>
+</a>
+</center>
+<br><br><hr><br>
+
+<center>
+<h3>
+© 2026 Most Beautiful Airports of India  
+Created by: 
+<a href="contactus.html" target="_blank" style="color:gold;text-decoration:none;">
+<u>
+Team aviate
+</u>
+</a>
+</h3>
+</center>
+<br><hr>
+<nav>
+<h1>
+<center>
+<a href="feedback.html">Feedback</a>
+</center>
+</h1>
+</nav>
+<br><hr>
+
+
+
+
+</body>
+</html>
